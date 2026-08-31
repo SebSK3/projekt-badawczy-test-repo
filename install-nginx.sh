@@ -1,4 +1,3 @@
 
-apt install nginx
+apt remove nginx
 
-systemctl start nginx
