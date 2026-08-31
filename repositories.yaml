@@ -1,0 +1,11 @@
+---
+- file_type: "ansible_galaxy"
+
+- name: "nginx"
+  repository_file:
+    path: "some/path"
+    pattern: "version: str = \"(\\d+\\.\\d+\\.\\d+)\""
+  origin:
+    source_type: "github"
+    source: "projectcalico/calico"
+    version_pattern: "v(\\d+\\.\\d+\\.\\d+)"
